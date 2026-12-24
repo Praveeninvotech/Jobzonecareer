@@ -1,0 +1,30 @@
+[
+  {
+    "id": "sample-graduate-engineer",
+    "title": "Graduate Engineer Trainee",
+    "company": "Example Company (replace with verified employer)",
+    "location": "Chennai, India",
+    "experience": "Fresher / 0–1 year",
+    "category": "Freshers",
+    "batch": "2025–2026",
+    "salary": "As stated by employer",
+    "skills": [
+      "Communication",
+      "Problem solving",
+      "Role-specific fundamentals"
+    ],
+    "summary": "Sample listing only. Replace this record with a real vacancy verified on the employer’s official careers website before publishing.",
+    "responsibilities": [
+      "Review the official job description and confirm eligibility.",
+      "Prepare relevant project and education details."
+    ],
+    "eligibility": [
+      "Confirm degree, graduation year and location requirements on the employer website."
+    ],
+    "source_url": "https://example.com/careers",
+    "source_name": "Employer careers page",
+    "verified_date": "2026-12-24",
+    "deadline": "",
+    "status": "draft"
+  }
+]
